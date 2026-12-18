@@ -102,12 +102,14 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full">
-        <Script
+        {/* <Script
           src="https://compassai-widget.vercel.app/compass-widget.js"
           data-api="https://compassai-fm0k.onrender.com"
           data-name="Ask OpenLake"
           strategy="afterInteractive"
-        />
+        /> */}
+        <script src="https://compassai-fm0k.onrender.com/compass-widget.js"
+  data-compass="070c87a8-70fa-477c-ae26-8c4d71c1bbd6" defer></script>
         <PlausibleProvider src="https://plausible.io/js/pa-Fxh-6GHJlpUS4AXISXi-C.js">
           <SkipToMainLink />
           {children}
