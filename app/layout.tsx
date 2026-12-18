@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "/" },
   other: {
-    "compass-site-verification": "b0c697bd1f00ef82b0de3b9ec7556741",
+    "compass-site-verification": "ee156d07b36994c3a6bf859f9ffbf5a5",
   },
 };
 
@@ -109,7 +109,7 @@ export default function RootLayout({
           strategy="afterInteractive"
         /> */}
         <script src="https://compassai-fm0k.onrender.com/compass-widget.js"
-  data-compass="ef244290-7dc9-437d-ae2c-6ddedc3a967a" defer></script>
+  data-compass="a09bb063-b161-43a9-9863-4ee39cbd7f2b" defer></script>
         <PlausibleProvider src="https://plausible.io/js/pa-Fxh-6GHJlpUS4AXISXi-C.js">
           <SkipToMainLink />
           {children}
