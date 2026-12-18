@@ -109,7 +109,7 @@ export default function RootLayout({
           strategy="afterInteractive"
         /> */}
         <script src="https://compassai-fm0k.onrender.com/compass-widget.js"
-  data-compass="070c87a8-70fa-477c-ae26-8c4d71c1bbd6" defer></script>
+  data-compass="ef244290-7dc9-437d-ae2c-6ddedc3a967a" defer></script>
         <PlausibleProvider src="https://plausible.io/js/pa-Fxh-6GHJlpUS4AXISXi-C.js">
           <SkipToMainLink />
           {children}
