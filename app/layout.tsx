@@ -24,6 +24,9 @@ export const metadata: Metadata = {
     "student developer community",
   ],
   alternates: { canonical: "/" },
+  other: {
+    "compass-site-verification": "da28b7f2749762d7bdf94b1ffd4819bc",
+  },
 };
 
 const themesrc = `(function(){try{var s=localStorage.getItem('hc-site-theme'),t=s==='dark'||s==='light'?s:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),r=document.documentElement;if(t==='dark')r.classList.add('dark');r.style.colorScheme=t;}catch(_){}})();`;
@@ -99,12 +102,12 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full">
-<Script
-  src="https://compassai-widget.vercel.app/compass-widget.js"
-  data-api="https://compassai-fm0k.onrender.com"
-  data-name="Ask OpenLake"
-  strategy="afterInteractive"
-/>
+        <Script
+          src="https://compassai-widget.vercel.app/compass-widget.js"
+          data-api="https://compassai-fm0k.onrender.com"
+          data-name="Ask OpenLake"
+          strategy="afterInteractive"
+        />
         <PlausibleProvider src="https://plausible.io/js/pa-Fxh-6GHJlpUS4AXISXi-C.js">
           <SkipToMainLink />
           {children}
