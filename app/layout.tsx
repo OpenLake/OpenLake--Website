@@ -108,8 +108,8 @@ export default function RootLayout({
           data-name="Ask OpenLake"
           strategy="afterInteractive"
         /> */}
-        <script src="https://compassai-fm0k.onrender.com/compass-widget.js"
-  data-compass="a09bb063-b161-43a9-9863-4ee39cbd7f2b" defer></script>
+        <script src="https://compasz.vercel.app/compass-widget.js"
+  data-compass="476a918e-d415-443b-b68a-292a022cdc7e" defer></script>
         <PlausibleProvider src="https://plausible.io/js/pa-Fxh-6GHJlpUS4AXISXi-C.js">
           <SkipToMainLink />
           {children}
