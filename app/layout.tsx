@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "/" },
   other: {
-    "compass-site-verification": "ee156d07b36994c3a6bf859f9ffbf5a5",
+    "compass-site-verification": "a5a36dfe713b0cbd3b01c051b2d1125a",
   },
 };
 
